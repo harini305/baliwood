@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.vercel
+.env*
+*.log
+# audit, captures and originals stay local only
+docs/
+design-backups/
+qa-shots/

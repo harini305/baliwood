@@ -1,0 +1,424 @@
+{
+  "seo": {
+    "title": "Baliwood Bingin | Adults-Only Boutique Resort in Uluwatu",
+    "description": "In the heart of Bingin, Uluwatu, 5 minutes from the beach. Pool, rooftop yoga shala, spa and rooms with terrace, balcony or plunge pool."
+  },
+  "contact": {
+    "address": "Bingin, Jl. Ancak Sari No.2, Pecatu, Kec. Kuta Sel., Kabupaten Badung, Bali 80361",
+    "phoneLabel": "Front desk/reception",
+    "phone": "+62 811 3851 5550",
+    "whatsapp": "https://wa.me/6281138515550",
+    "email": "stay@baliwoodbingin.com",
+    "hours": "Monday to Sunday: 9:00 AM - 10:00 PM",
+    "instagram": "https://www.instagram.com/baliwood_bingin/",
+    "facebook": "https://www.facebook.com/profile.php?id=61573807617353",
+    "copyright": "© 2025 The Baliwood. All rights reserved."
+  },
+  "booking": {
+    "engine": "SiteMinder (book-now.baliwoodbingin.com -> book-directonline.com)",
+    "frameAncestors": "book-now.baliwoodbingin.com *.book-now.baliwoodbingin.com baliwoodbingin.com *.baliwoodbingin.com",
+    "availabilityUrlTemplate": "https://book-now.baliwoodbingin.com/?locale=en&items[0][adults]={adults}&items[0][children]=0&items[0][infants]=0&currency=IDR&checkInDate={in}&checkOutDate={out}&trackPage=yes",
+    "promo": "ISLANDTIME",
+    "bestRate": "Book on our official website and save 10% compared to third-party booking sites, plus priority supports for special requests."
+  },
+  "rooms": [
+    {
+      "id": "balcony-room",
+      "sourceUrl": "https://baliwoodbingin.com/accommodations/deluxe-studio/",
+      "name": "Balcony Room",
+      "subheading": "Above the pool, among the palms",
+      "intro": [
+        "Located on the upper floor, our Balcony Rooms in Bingin, Uluwatu are thoughtfully designed for comfort and style. Each room features elegant furnishings and opens onto a private balcony overlooking the pool, the perfect setting for a morning coffee or a quiet moment after a day at the beach.",
+        "Each room has a king-size bed (180 × 200 cm), softly lit from behind, and a desk with a fridge, minibar and coffee and tea making facilities. The bathroom is stocked with bathrobes and our own Baliwood bath amenities."
+      ],
+      "features": [
+        "44 m²",
+        "King-size bed (180 × 200 cm)",
+        "Up to 2 adults",
+        "Upper floor",
+        "Private balcony with pool view",
+        "En-suite bathroom with rain shower",
+        "Desk and make-up table",
+        "Fan and air conditioning",
+        "Rooftop yoga shala",
+        "High-speed wifi",
+        "Fridge",
+        "Minibar",
+        "Coffee and tea making facilities",
+        "Hairdryer",
+        "Iron and ironing board (on request)",
+        "Personal safe deposit box",
+        "Bathrobes",
+        "Baliwood bath amenities",
+        "Beach towels"
+      ],
+      "beds": "1 king-size bed (180 × 200 cm)",
+      "gallery": [
+        "2025_02_The-Baliwood-Bingin-7.jpeg",
+        "2025_02_The-Baliwood-Bingin-2.jpeg",
+        "2025_02_The-Baliwood-Bingin-6.jpeg",
+        "2025_02_DSC00006.jpg",
+        "2025_02_The-Baliwood-Bingin-5.jpeg",
+        "2025_02_The-Baliwood-Bingin-1.jpeg",
+        "2025_02_The-Baliwood-Bingin-13.jpeg"
+      ]
+    },
+    {
+      "id": "garden-room",
+      "sourceUrl": "https://baliwoodbingin.com/accommodations/premium-double-room-with-terrace/",
+      "name": "Garden room with terrace",
+      "subheading": "A private terrace among the palms",
+      "intro": [
+        "Located on the ground floor, our spacious Garden Rooms open onto a private terrace screened by palms, designed to create a relaxing atmosphere. Each room features a bar counter with a fridge and minibar, a wardrobe, a cozy reading corner, and a bathroom with a partially open-air garden shower, adding a unique touch of tropical charm.",
+        "These rooms are the perfect retreat to relax, recharge, and immerse yourself in the beauty of Bali."
+      ],
+      "features": [
+        "52 m²",
+        "King-size bed (180 × 200 cm)",
+        "Up to 2 adults",
+        "Ground floor, a metre above the pool deck",
+        "Private terrace screened by palms",
+        "En-suite bathroom with partially open-air outdoor shower",
+        "Bar counter, wardrobe and reading corner",
+        "High-speed wifi",
+        "Bath amenities",
+        "Towels and bathrobes",
+        "Hairdryer",
+        "Refrigerator and minibar",
+        "Coffee and tea making facilities",
+        "Fan and air conditioning",
+        "Personal safe"
+      ],
+      "beds": "1 King size Bed",
+      "gallery": [
+        "2025_02_The-Baliwood-Bingin-36.jpeg",
+        "2025_02_The-Baliwood-Bingin-38.jpeg",
+        "2025_02_The-Baliwood-Bingin-26.jpeg",
+        "2025_02_The-Baliwood-Bingin-24.jpeg",
+        "2025_02_The-Baliwood-Bingin-25.jpeg",
+        "2025_02_The-Baliwood-Bingin-41.jpeg",
+        "2025_02_The-Baliwood-Bingin-13.jpeg"
+      ]
+    },
+    {
+      "id": "poolside-room",
+      "sourceUrl": "https://baliwoodbingin.com/accommodations/superior-double-room-with-balcony/",
+      "name": "Poolside room with terrace",
+      "subheading": "Poolside Room with Terrace",
+      "intro": [
+        "Our Poolside Rooms in Bingin, Uluwatu sit on the ground floor and open onto a private terrace screened by palms, with the pool just a step beyond. Each room has a king-size bed, a bar counter with a fridge, minibar and coffee and tea making facilities, and a cozy reading corner. The bathroom open into a partially open-air garden shower, adding a unique touch of tropical charm allowing you to connect with nature as you refresh.",
+        "With thoughtful amenities, and a calm ambiance, these rooms are the ideal setting to relax and restore. Perfect for couples or solo travelers looking for a peaceful retreat to experience Bali’s serene beauty."
+      ],
+      "features": [
+        "56 square meters",
+        "Up to 3 guests",
+        "King-size bed, 180 × 200 cm",
+        "Private terrace, a step from the pool",
+        "Partially open-air garden shower",
+        "Rooftop yoga shala",
+        "High speed WIFI",
+        "Bar counter",
+        "Fridge",
+        "Minibar",
+        "Coffee and tea making facilities",
+        "Fan and air conditioning",
+        "Desk",
+        "Hairdryer",
+        "Personal safe deposit box",
+        "Bathrobes",
+        "Baliwood bath amenities",
+        "Beach towels"
+      ],
+      "beds": "1 king-size bed (180 × 200 cm)",
+      "gallery": [
+        "2025_02_The-Baliwood-Bingin-8.jpeg",
+        "2025_02_The-Baliwood-Bingin-14.jpeg",
+        "2025_02_The-Baliwood-Bingin-19.jpeg",
+        "2025_02_The-Baliwood-Bingin-21.jpeg",
+        "2025_02_The-Baliwood-Bingin-15.jpeg",
+        "2025_02_The-Baliwood-Bingin-18.jpeg",
+        "2025_02_The-Baliwood-Bingin-23.jpeg"
+      ]
+    },
+    {
+      "id": "poolside-twin",
+      "sourceUrl": "https://baliwoodbingin.com/accommodations/superior-twin-room-with-balcony/",
+      "name": "Poolside twin room with terrace",
+      "subheading": "Poolside Twin with Terrace",
+      "intro": [
+        "Our spacious Twin Rooms are ground-floor rooms in Bingin, Uluwatu, with two single beds and a private terrace screened by palms, with the pool just a step beyond.",
+        "Each room has a bar counter with a fridge, minibar and coffee and tea making facilities, and a cozy reading corner. The bathroom opens into a partially open-air garden shower, adding a unique touch of tropical charm.",
+        "These rooms are perfect for friends travelling together, and for retreat guests who’d rather share than pay for a room of their own."
+      ],
+      "features": [
+        "56 square meters",
+        "Up to 3 guests",
+        "Two single beds, 120 × 200 cm",
+        "Private terrace, a step from the pool",
+        "Partially open-air garden shower",
+        "Fan and air conditioning",
+        "Reading corner",
+        "Rooftop yoga shala",
+        "High speed WIFI",
+        "Bar counter",
+        "Fridge",
+        "Minibar",
+        "Coffee and tea making facilities",
+        "Desk",
+        "Hairdryer",
+        "Personal safe deposit box",
+        "Bathrobes",
+        "Baliwood bath amenities",
+        "Beach towels"
+      ],
+      "beds": "2 twin size beds 120x200",
+      "gallery": [
+        "2025_02_The-Baliwood-Bingin-16.jpeg",
+        "2025_02_The-Baliwood-Bingin-21.jpeg",
+        "2025_02_The-Baliwood-Bingin-19.jpeg",
+        "2025_02_The-Baliwood-Bingin-20.jpeg",
+        "2025_02_The-Baliwood-Bingin-18.jpeg",
+        "2025_02_The-Baliwood-Bingin-13.jpeg",
+        "2025_02_The-Baliwood-Bingin-41.jpeg"
+      ]
+    },
+    {
+      "id": "plunge-pool-suite",
+      "sourceUrl": "https://baliwoodbingin.com/accommodations/baliwood-pool-suites/",
+      "name": "Plunge Pool Suites",
+      "subheading": "Plunge Pool Suite",
+      "intro": [
+        "Set apart on the upper floor, our Plunge Pool Suites are the only rooms at Baliwood Bingin with a pool of their own. Each opens onto a large private terrace with a plunge pool and woven outdoor chairs. Morning coffee, a cool dip in the afternoon, a drink at sunset, all at your own pace and in complete privacy.",
+        "Inside, a king-size bed (180 × 200 cm) is softly lit from behind, with a separate lounge area to relax in. Floor-to-ceiling windows bring in the light and the view over Bingin, with a ceiling fan and air conditioning to keep it cool.",
+        "A bar counter holds a fridge, minibar and coffee and tea making facilities, and the bathroom is stocked with bathrobes and our own Baliwood bath amenities.",
+        "The suites are made for couples on a honeymoon or anniversary, for anyone celebrating something special, and for guests who simply want more space and privacy for their stay in Bali."
+      ],
+      "features": [
+        "78 square meters",
+        "Up to 2 guests, or 3 with the sofa bed",
+        "King-size bed, 180 × 200 cm, plus sofa bed, 90 × 196 cm",
+        "Large private terrace",
+        "Private plunge pool",
+        "Separate lounge area",
+        "Fan and air conditioning",
+        "Rooftop yoga shala",
+        "High speed WIFI",
+        "Bar counter",
+        "Fridge",
+        "Minibar",
+        "Coffee and tea making facilities",
+        "Desk",
+        "Hairdryer",
+        "Iron and ironing board",
+        "Personal safe deposit box",
+        "Bathrobes",
+        "Baliwood bath amenities",
+        "Beach towels"
+      ],
+      "beds": "1 King size Bed",
+      "gallery": [
+        "2025_02_The-Baliwood-Bingin-31.jpeg",
+        "2025_02_The-Baliwood-Bingin-49.jpeg",
+        "2025_02_The-Baliwood-Bingin-48.jpeg",
+        "2025_02_The-Baliwood-Bingin-47.jpeg",
+        "2025_02_The-Baliwood-Bingin-32.jpeg",
+        "2025_02_The-Baliwood-Bingin-50.jpeg",
+        "2025_02_The-Baliwood-Bingin-30.jpeg"
+      ]
+    }
+  ],
+  "villa": {
+    "sourceUrl": "https://baliwoodbingin.com/accommodations/the-resort/",
+    "heading": "Your Private Villa in Uluwatu",
+    "paragraphs": [
+      "Rent Baliwood Bingin as a private villa. With 14 en-suite rooms for up to 30 guests, the whole property is reserved for your group, in the heart of Bingin, Uluwatu, just 5 minutes from the beach.",
+      "The spaces: an open-plan kitchen with a long dining table for shared meals, a sunken lounge opening onto the two-tier glass-fronted pool, an on-site spa, and a bamboo yoga shala that takes up the whole rooftop, with views over the hills of Uluwatu.",
+      "Who it’s for: retreats and workshops, milestone birthdays and special occasions, pre-wedding groups, and families and friends who want a place of their own.",
+      "Tailored to your group: our team will help plan your stay around your schedule, and can arrange extras such as private yoga classes, spa treatments, and a projector for workshops or movie nights on the rooftop."
+    ],
+    "benefits": [
+      {
+        "title": "Customizable Spaces",
+        "text": "Perfect for yoga, wellness retreats, and events, with options to tailor the setup for both large groups (up to 30 people with extra beds) and smaller gatherings."
+      },
+      {
+        "title": "Scalable Accommodation",
+        "text": "Book the whole villa or just the rooms you need, across 14 en-suite rooms with comfort for every guest."
+      },
+      {
+        "title": "Complete Wellness Experience",
+        "text": "A spa treatment room, a two-tier glass-fronted pool and a rooftop yoga shala, designed to provide a holistic approach to wellness"
+      },
+      {
+        "title": "Customized for your needs",
+        "text": "Our villa can be tailored to your group, ensuring your retreat or event is exactly how you envisioned it, with extras like private yoga classes, spa treatments, and a projector for workshops or movie nights on the rooftop."
+      },
+      {
+        "title": "Everything Taken Care Of",
+        "text": "Our warm, attentive team is on hand throughout your stay, from a light breakfast every morning and daily housekeeping to fresh water, drinks and poolside service whenever you need it."
+      },
+      {
+        "title": "The Best of Uluwatu",
+        "text": "In the heart of Bingin, 5 minutes from the beach, close to Uluwatu’s surf breaks, beach clubs and sunset spots, and about 50 minutes from the airport."
+      }
+    ],
+    "beds": "12 King size Beds | 4 Single Beds",
+    "price": "From Euro 2800 per night",
+    "terms": "Flexible cancellation",
+    "gallery": [
+      "2025_02_The-Baliwood-Bingin-58.jpeg",
+      "2025_02_The-Baliwood-Bingin-60.jpeg",
+      "2025_02_The-Baliwood-Bingin-56.jpeg",
+      "2025_04_baliwood-bingin5-1.jpeg",
+      "2025_02_The-Baliwood-Bingin-57.jpeg",
+      "2026_01_IMG_9663.jpg",
+      "2025_02_The-Baliwood-Bingin-54.jpeg",
+      "2025_02_The-Baliwood-Bingin-55.jpeg",
+      "2025_02_The-Baliwood-Bingin-52.jpeg"
+    ],
+    "video": [
+      "2026_02_IMG_0107.mp4",
+      "2026_02_IMG_0106.mp4"
+    ]
+  },
+  "testimonials": [
+    {
+      "quote": "Our stay at Baliwood Bingin was nothing short of magical. The villa is perched on the cliffs with breathtaking views of the ocean, creating a serene atmosphere that is perfect for relaxation. The staff was incredibly attentive and made sure every detail of our stay was perfect. The yoga sessions on the rooftop were a highlight, offering the most peaceful start to our days. We can’t wait to return to this hidden gem!",
+      "name": "Anton"
+    },
+    {
+      "quote": "Baliwood Bingin exceeded all our expectations. We came for a wellness retreat, and the experience was truly transformative. The spa treatments were heavenly, and the yoga instructors were top-notch. The property itself is stunning, with beautifully designed rooms and an infinity pool that blends seamlessly with the horizon. The attention to detail and the warm hospitality made our stay unforgettable. Highly recommended for anyone looking to recharge in paradise.",
+      "name": "Jasmin"
+    },
+    {
+      "quote": "We chose Baliwood Bingin for our wedding, and it was the best decision we could have made. The venue is absolutely breathtaking, with panoramic views that provided the perfect backdrop for our special day. The team went above and beyond to ensure everything was flawless, from the ceremony to the reception. Our guests were blown away by the beauty of the villa and the quality of the service. It was a dream come true, and we will cherish the memories forever.",
+      "name": "Bert"
+    },
+    {
+      "quote": "Baliwood Bingin is truly a slice of paradise. From the moment we arrived, we were welcomed with warmth and hospitality. The villa is immaculate, blending modern luxury with Balinese charm. We loved waking up to the sound of the ocean and enjoying our morning coffee by the infinity pool. The on-site spa and yoga sessions were just what we needed to unwind and de-stress. This place is a must-visit for anyone looking to experience the best of Bali in a peaceful and luxurious setting.",
+      "name": "Anna"
+    }
+  ],
+  "faq": [
+    {
+      "q": "What is the check-in and check-out time?",
+      "a": [
+        "Check-in is at 3:00 PM, and check-out is at 11:00 AM. We offer flexible check-in/check-out times based on availability—please contact us in advance to make arrangements."
+      ]
+    },
+    {
+      "q": "Do you offer airport transfers?",
+      "a": [
+        "Yes, we provide airport transfer services for an additional fee. Please let us know your flight details in advance so we can arrange a smooth pickup."
+      ]
+    },
+    {
+      "q": "Is breakfast included in the stay?",
+      "a": [
+        "Breakfast is not included in your stay, but we’ve got you covered! We collaborate with some wonderful local restaurants, and we are surrounded by fantastic dining options.",
+        "For exceptional coffee, head to Arabica, or indulge in delicious breakfasts at places like Alchemy, Artisan or Drifter, or check out the chick vibes of Gooseberry. You’ll find plenty of options in walking distance to kickstart your morning perfectly!"
+      ]
+    },
+    {
+      "q": "Are pets allowed?",
+      "a": [
+        "Unfortunately, pets are not allowed at the villa to ensure the comfort and safety of all our guests."
+      ]
+    },
+    {
+      "q": "Can I rent the entire villa?",
+      "a": [
+        "Yes, the villa is available for exclusive full-villa rentals, perfect for large groups, weddings, or retreats."
+      ]
+    },
+    {
+      "q": "What is the neighborhood like?",
+      "a": [
+        "The villa is located in the peaceful cliffs of Bingin Uluwatu, surrounded by stunning natural beauty and offering breathtaking ocean views. The area is known for its laid-back atmosphere and proximity to some of Bali’s best beaches and surf spots."
+      ]
+    },
+    {
+      "q": "Are there restaurants and shops nearby?",
+      "a": [
+        "Yes, there are several local restaurants, cafes, and shops within walking distance. The popular beaches of Bingin and Padang Padang are also just a short drive away."
+      ]
+    },
+    {
+      "q": "Is the area safe?",
+      "a": [
+        "Absolutely. The neighborhood is very safe, and our villa is secured with 24-hour surveillance and a gated entrance."
+      ]
+    },
+    {
+      "q": "What are the house rules?",
+      "a": [
+        "No smoking: Smoking is not allowed inside the villa. Designated smoking areas are provided outdoors.",
+        "No pets: To maintain a clean and allergy-free environment, pets are not permitted.",
+        "Quiet hours: Please respect quiet hours from 10:00 PM to 7:00 AM to ensure a peaceful stay for all guests.",
+        "No parties or events: Unless you have booked the villa for a specific event, parties or large gatherings are not allowed."
+      ]
+    },
+    {
+      "q": "What if I need to cancel my booking?",
+      "a": [
+        "Our cancellation policy varies depending on the season and the nature of your booking. Please refer to your booking confirmation or contact us for specific details.",
+        "If you have any additional questions, don’t hesitate to reach out to us—we’re here to help make your stay as comfortable and enjoyable as possible!"
+      ]
+    }
+  ],
+  "facilities": [
+    {
+      "name": "Rooftop Yoga Shala",
+      "text": "Begin your day with a sunrise yoga session on our rooftop shala, offering views of Bingin and the Indian Ocean."
+    },
+    {
+      "name": "Onsite Spa",
+      "text": "Indulge in a range of holistic treatments at our on-site spa."
+    },
+    {
+      "name": "Pool",
+      "text": "Designed as the centrepiece of Baliwood, our two-tier pool has clear glass fronts, a shallow upper pool for lounging and a main pool below. Made for slow days in the sun."
+    },
+    {
+      "name": "Common Area",
+      "text": "Our beautifully appointed common area is a communal space where guests can connect, relax, and enjoy a variety of activities."
+    }
+  ],
+  "spaTreatments": [
+    "Massages",
+    "Facial treatments",
+    "Couples massages",
+    "Body scrubs and wraps",
+    "Yoga and meditation sessions",
+    "Nail care"
+  ],
+  "yogaPrivate": [
+    "Customized one-to-one coaching",
+    "Led by experience yoga teachers",
+    "75-minute private session tailored to your needs"
+  ],
+  "retreatInterests": [
+    "Yoga classes",
+    "Wellness treatments",
+    "Meditation sessions",
+    "Host a retreat",
+    "Join a retreat"
+  ],
+  "occasionInterests": [
+    "Retreat",
+    "Corporate event",
+    "Wedding groups",
+    "Special celebrations"
+  ],
+  "offerTropicalWellnessEscape": {
+    "title": "Tropical Wellness Escape",
+    "text": "Book a minimum 3-night stay and receive exceptional benefits, including a calming massage, rejuvenating yoga sessions, and a refreshing tropical fruit platter.",
+    "inclusion": [
+      "Tropical fruit basket upon arrival",
+      "1 x 60 minutes Balinese Massage for 2 adults",
+      "Daily sunrise yoga session",
+      "Complimentary high-speed Wi-Fi"
+    ]
+  },
+  "lastMinute": "Book within 14 days of your arrival and receive 10% off your stay."
+}
