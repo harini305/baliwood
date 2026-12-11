@@ -12,8 +12,8 @@ import { useSite } from './SiteState';
 gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 // Desktop with a mouse: the section pins under the header and scrolling moves the rooms
-// sideways (ScrollTrigger scrub). Moving the cursor across the rail pans it further toward
-// the side you point at. Touch, small screens and reduced motion keep the swipe rail.
+// sideways (ScrollTrigger scrub). Moving the cursor into the rail's left or right edge pans
+// it toward that side, easing back as the cursor leaves the edge; the middle stays still. Touch, small screens and reduced motion keep the swipe rail.
 const SCRUB_MQ = '(min-width: 900px) and (min-height: 600px) and (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)';
 
 function useScrollRail(sectionRef, railRef) {
@@ -44,18 +44,25 @@ function useScrollRail(sectionRef, railRef) {
         onUpdate: (self) => { p = self.progress; apply(); },
       });
 
+      // Edge zones pan; the middle and any button hold still, so a Book or Photos button
+      // never slides away from the pointer on its way there.
+      const EDGE = 0.16;
       const onMove = (e) => {
+        if (e.target.closest('button, a')) return;
         const r = sec.getBoundingClientRect();
         const t = gsap.utils.clamp(0, 1, (e.clientX - r.left) / r.width);
         const range = Math.min(T * 0.3, last.offsetWidth * 0.7);
-        off = (t - 0.5) * 2 * range;
+        if (t < EDGE) off = -(1 - t / EDGE) * range;
+        else if (t > 1 - EDGE) off = ((t - (1 - EDGE)) / EDGE) * range;
+        else return;
         apply();
       };
       const onLeave = () => { off = 0; apply(); };
       // keyboard: bring a focused card into view by scrolling to its point on the track
       const onFocus = (e) => {
         const card = e.target.closest?.('.room-card');
-        if (!card || !T) return;
+        // keyboard only: a mouse press also focuses, and scrolling then would move the button away
+        if (!card || !T || !e.target.matches(':focus-visible')) return;
         const want = gsap.utils.clamp(0, T, card.offsetLeft - (visible() - card.offsetWidth) / 2);
         off = 0;
         window.scrollTo({ top: st.start + (want / T) * (st.end - st.start), behavior: 'instant' });

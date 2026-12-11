@@ -40,12 +40,20 @@ export default function Villa() {
     if (!v) return undefined;
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduce) return undefined;
+    // the video file is only requested once the villa is about to scroll into view
+    const near = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting) return;
+      near.disconnect();
+      const s = v.querySelector('source');
+      if (!s.getAttribute('src')) { s.src = s.dataset.src; v.load(); }
+    }, { rootMargin: '400px 0px' });
+    near.observe(v);
     const io = new IntersectionObserver(([e]) => {
       if (e.isIntersecting) v.play().catch(() => {});
       else v.pause();
     }, { threshold: 0.2 });
     io.observe(v);
-    return () => io.disconnect();
+    return () => { near.disconnect(); io.disconnect(); };
   }, []);
 
   const onKey = (e) => {
@@ -69,11 +77,11 @@ export default function Villa() {
           muted
           loop
           playsInline
-          preload="metadata"
+          preload="none"
           poster={src('villa-poster', 1440)}
           aria-hidden="true"
         >
-          <source src="/media/villa-drone.mp4" type="video/mp4" />
+          <source data-src="/media/villa-drone.mp4" type="video/mp4" />
         </video>
         <div className="villa-scrim" aria-hidden="true" />
       </div>
